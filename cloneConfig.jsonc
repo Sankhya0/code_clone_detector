@@ -1,0 +1,19 @@
+{
+    "options":
+    {
+        "minTokens": 50,
+        "ignoreCase": false,
+        "minLines": 10,
+        "maxLines": 100000,
+        "maxSize": "100kb"
+        // "ignorePattern": ["import\\s+.*\\s+from\\s+['\"].*['\"];"]
+    },
+    "ignoreFilePath": ["node_modules", ".git", "tests", "__tests__", "less", "spec"],
+    "logLevel": "1", //level 1 - file in process and time
+    "workerCount" : 10,
+    "storePath" : "./storePath",
+    "batchSize" : 100
+}
+
+//TODO
+// Pattern - only files of formats given in this array will be checked

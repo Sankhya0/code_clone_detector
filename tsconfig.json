@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "module": "commonjs",
+    "target": "es2015",
+    "declaration": true,
+    "sourceMap": true,
+    "esModuleInterop": true,
+    "outDir": "./dist",
+    "skipLibCheck": true,
+  },
+  "paths": {
+    "@logger": ["./ccd/utils/common_utils/loggerSetup.ts"],
+  },
+  "include": ["ccd/**/*"],
+  "exclude": [
+    "node_modules",
+    "dist",
+    "packages"
+  ]
+}
